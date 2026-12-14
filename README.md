@@ -1,11 +1,34 @@
 ### Hi, I’m Hodhan!
-💻 Computer Science student with a genuine passion for technology and continuous learning<br/>
-🎓 Studying at the University of Nairobi<br/>
-🌐 Currently building skills in full-stack development<br/>
-🧑‍💻 Gaining hands-on, real-world experience at Adeso Africa<br/>
-📚 Always curious — exploring new tools, frameworks, and ways of solving problems<br/>
-🚀 Motivated by turning what I learn into things I can actually build.
+# Hi, I'm Hodhan! ✳
 
+> Part analytical mind, part creative soul.
+
+I'm a Computer Science student at the **University of Nairobi**, interested in the thinking behind technology, the architecture of software, and the endless possibilities of building meaningful things.
+
+### `whoami`
+
+- 🎓 Computer Science student @ University of Nairobi
+- 💻 Exploring software engineering, full-stack development & cybersecurity
+- 🧠 Interested in problem-solving, systems thinking and understanding how things work beneath the surface.
+- 🌱 Constantly experimenting with ideas, tools and technologies.
+
+### `beyond_the_screen`
+
+Not everything happens behind a screen. I enjoy painting, crocheting, DIY projects and making things from scratch. I'm drawn to the little details, thoughtful creations and the quieter corners of life.
+
+### `currently_exploring`
+
+- Software development
+- Cybersecurity
+- Full-stack development
+- New technologies and frameworks
+- Creative approaches to problem-solving
+
+### `a_little_note`
+
+I like understanding how things work, imagining how they could work differently, and turning ideas into something tangible.
+
+**Always a student of something. Always a maker of something.**
 
 ## 🌐 Socials
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/hodhana_jj) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hodhan-farah-3020b5388) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@hodhana_j) 
